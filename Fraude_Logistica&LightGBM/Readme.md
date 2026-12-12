@@ -24,6 +24,9 @@ EDA
 Concluciones sobre los modelos evaluados.
 <img width="1305" height="646" alt="image" src="https://github.com/user-attachments/assets/4275e594-24a5-402d-9428-f8e8331eba71" />
 
+Importancia de las variables (SHAP)
+<img width="685" height="626" alt="image" src="https://github.com/user-attachments/assets/b1ae020f-37bb-453c-a466-a088433f7ea0" />
+
 
 ## Créditos y autor
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nestor_Diaz-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/contadornestordiaz/)
