@@ -30,6 +30,12 @@ Metricas: MAPE
 Grafico de historicos, pronostico + 90 dias  
 <img width="713" height="439" alt="image" src="https://github.com/user-attachments/assets/fec24dae-13e0-441b-9be3-79ff6ca8932a" />
 
+Puntos negros (y): Son los datos históricos reales (las observaciones reales con las que se entrenó el modelo). Representan la dispersión y la volatilidad real del negocio o proceso. Hay días con picos muy altos que se escapan del promedio reflejando el ruido natural de los datos.
+
+La línea azul fuerte (yhat): Es la predicción/ajuste del modelo. En la parte donde se cruza con los puntos negros muestra cómo aprendió el modelo a imitar el pasado (su nivel de ajuste). Los picos hacia arriba que tiene la línea azul de forma regular corresponden al efecto de los regresores extra y la estacionalidad de los fines de semana. En la parte de predicciones (a la derecha de la linea puntuada roja) los puntos negros desaparecen. porque ahí la línea azul pasa a ser puramente el pronóstico (forecast) a futuro.
+
+La franja sombreada azul claro: Es el intervalo de incertidumbre (por defecto suele ser del 80% o 95%). Es el margen de error esperado, el modelo dice por ejemplo que no sabe el numero exacto del día de mañana, pero hay un alto nivel de confianza en que el valor real va a caer dentro de esta banda sombreada.
+
 
 ## Créditos y autor
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nestor_Diaz-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/contadornestordiaz/)
